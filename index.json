@@ -1,6 +1,6 @@
 {
  "schema": "cain42.public_evidence_index.v1",
- "generated_at": "2026-12-14T01:15:32.291264Z",
+ "generated_at": "2026-12-14T01:40:00.000000Z",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "note": "Report-derived index; every entry links to a local sealed package, not externally replicated.",
  "studies": [
@@ -297,6 +297,13 @@
    "verdict": "**Verdict:** **`ELIMINATION_SCALING_CHARACTERISED`** \u2014 S1 \u2705 S2 \u2705 S3 \u2705 S4 \u2705 S5 \u2705",
    "external": "**External replications: 0 \u00b7 Model calls: 0**",
    "commit": "2f2a5af60"
+  },
+  {
+   "dir": "CAIN42_RSI_RESID3_2026-12-13",
+   "title": "RSI-RESID-3 \u2014 static-best-arm ceiling held (H1 FAIL), bounded structural residual audit (H2 PASS)",
+   "verdict": "**Verdict:** **`H1_FAIL_H2_PASS_BOUNDED`** \u2014 H1 \u274c H2 \u2705 (bounded) \u00b7 H3\u2013H5 NOT TESTED \u00b7 H6/H7 partial \u00b7 H8/H9 \u2705 \u00b7 H10 \u274c (0)",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged ops: 15,060,123 (estimate; cap 200,000,000)**",
+   "commit": "cc05d83d0"
   },
   {
    "dir": "CAIN42_RSI_SCHEMA1_PARAMETER_INVENTION_2026-12-14",

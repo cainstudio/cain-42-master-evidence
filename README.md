@@ -7,6 +7,12 @@ frontier (2026-12-14).
 
 - Latest frontier: RSI-BOUND-6 (`LADDER_EDGE_SUPPORTED`, pooled declared 1.000, large tails
   1.000) and RSI-BOUND-7 (`HYBRID_LADDER_SUPPORTED`, H6 cost miss reported).
+- **New (2026-12-14): RSI-RESID-3** — the static-best-arm ceiling held (H1 FAIL: solve tied 0.8529,
+  efficiency lost 0/16 paired seeds) while a structural residual audit passed bounded (H2: 36/40 traps,
+  16/20 zero-mean parity traps the magnitude certificate accepted, 10.2% clean false rejection).
+  Follow-up pilots RESID-4/5 are partial (registration refused). Package:
+  <https://github.com/cainstudio/cain42-rsi-resid3-2026-12-13> · Discussion:
+  <https://github.com/cainstudio/CAIN-42-Superorganism/discussions/5>
 - External replications: **0**. Internal replay and cryptographic sealing are not external
   replication.
 - The index lists each study's result, limitations, and canonical local evidence package.

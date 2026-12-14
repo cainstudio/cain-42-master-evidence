@@ -2,7 +2,7 @@
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
-Generated from 49 sealed/verdict-bearing reports. External replications: **0** unless a row says otherwise.
+Generated from 50 sealed/verdict-bearing reports. External replications: **0** unless a row says otherwise.
 
 | Study directory | Verdict | External |
 |---|---|---|
@@ -48,6 +48,7 @@ Generated from 49 sealed/verdict-bearing reports. External replications: **0** u
 | `CAIN42_RSI_QUERY1_ACTIVE_DISAMBIG_2026-12-13` | Verdict: `PARTIAL` — Q1 ✅ Q2 ❌ Q3 ✅ Q4 ❌ Q5 ✅ | **External replications: 0 · Model calls: 0** |
 | `CAIN42_RSI_QUERY2_ELIMINATION_2026-12-13` | Verdict: `ELIMINATION_QUERY_SUPPORTED` — E1 ✅ E2 ✅ E3 ✅ E4 ✅ E5 ✅ | **External replications: 0 · Model calls: 0** |
 | `CAIN42_RSI_QUERY3_SCALING_2026-12-13` | Verdict: `ELIMINATION_SCALING_CHARACTERISED` — S1 ✅ S2 ✅ S3 ✅ S4 ✅ S5 ✅ | **External replications: 0 · Model calls: 0** |
+| `CAIN42_RSI_RESID3_2026-12-13` | Verdict: `H1_FAIL_H2_PASS_BOUNDED` — H1 ❌ H2 ✅ (bounded) · H3–H5 NOT TESTED · H6/H7 partial · H8/H9 ✅ · H10 ❌ (0) | **External replications: 0 · Model calls: 0 · Charged ops: 15,060,123 (estimate; cap 200,000,000)** |
 | `CAIN42_RSI_SCHEMA1_PARAMETER_INVENTION_2026-12-14` | Verdict: `SCHEMA_INVENTION_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ❌ H5 ✅ H6 ✅ H7 ✅ H8 ✅ | **External replications: 0 · Model calls: 0 · Arm-evaluations: 17,664 · Primitive applications: 15,361,903** |
 | `CAIN42_RSI_SCHEMA2_VALIDATION_2026-12-14` | Verdict: `VALIDATION_PLACEMENT_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ H8 ✅ H9 ✅ | **External replications: 0 · Model calls: 0 · Charged primitive applications: 26,046,788 (all arms)** |
 | `CAIN42_RSI_TIER1_SCALED_TIER_2026-12-14` | Verdict: `TIER_SCALED_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ | **External replications: 0 · Model calls: 0 · Arm-evaluations: 24,192 · Primitive applications: 9,472,896** |

@@ -16,3 +16,7 @@ frontier (2026-12-14).
   manifest. Scientific claims must be traced to the sealed packages before reuse.
 
 See `INDEX.md` and `DEPLOYMENT_MANIFEST.json`.
+
+## What is CAIN-42?
+
+See [WHAT_IS_CAIN42.md](WHAT_IS_CAIN42.md) for the definition, demonstrated capabilities, limits and standing status.

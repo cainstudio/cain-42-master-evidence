@@ -20,5 +20,7 @@
   "homepages/observatory are separate surfaces requiring individual audit and deployment",
   "full ~1000-directory secret/PII scan and cross-surface consistency audit not completed"
  ],
- "studies_indexed": 49
+ "studies_indexed": 49,
+ "canonical_document": "WHAT_IS_CAIN42.md",
+ "definition": "Governed experimental RSI architecture for bounded program discovery; not an AGI."
 }

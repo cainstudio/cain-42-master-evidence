@@ -22,6 +22,11 @@ frontier (2026-12-14).
   compute-matched generic beam gains `0`. Package:
   <https://github.com/cainstudio/cain42-rsi-resid7-2026-12-14> · Discussion:
   <https://github.com/cainstudio/CAIN-42-Superorganism/discussions/7>
+- **Newest (2026-12-14): RSI-LINEAGE-1 + CAIN-RSI-Bench v1** — a protected 5-tier benchmark and
+  the lineage test. Discovery raises protected `0.348 → 0.913`, but at `2.66×` ops and with no
+  successor improvement (`G1`/`G2` never beat `G0`). **Outcome B: first-order mechanism gain
+  only.** Package: <https://github.com/cainstudio/cain42-rsi-bench-lineage1-2026-12-14> ·
+  Discussion: <https://github.com/cainstudio/CAIN-42-Superorganism/discussions/8>
 - External replications: **0**. Internal replay and cryptographic sealing are not external
   replication.
 - The index lists each study's result, limitations, and canonical local evidence package.

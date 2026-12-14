@@ -1,6 +1,6 @@
 {
  "schema": "cain42.public_evidence_index.v1",
- "generated_at": "2026-12-14T02:45:00.000000Z",
+ "generated_at": "2026-12-14T03:30:00.000000Z",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "note": "Report-derived index; every entry links to a local sealed package, not externally replicated.",
  "studies": [
@@ -220,6 +220,13 @@
    "verdict": "**Verdict:** **`GAP_CENSUS_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705",
    "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 7,776 \u00b7 Primitive applications: 1,293,120**",
    "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_LINEAGE1_2026-12-14",
+   "title": "RSI-LINEAGE-1 \u2014 CAIN-RSI-Bench v1 and the lineage test (Outcome B: first-order only)",
+   "verdict": "**Verdict:** **`OUTCOME_B_FIRST_ORDER_ONLY`** \u2014 discovery 0.348\u21920.913 but 2.66\u00d7 ops; witness ablation \u22120.174; G1/G2 never beat G0\u2019s successor",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 G0 discovery ops: 27,876; G1 1,331\u20132,576**",
+   "commit": "f673e9766"
   },
   {
    "dir": "CAIN42_RSI_OBS1_OBSERVABILITY_2026-12-14",

@@ -27,6 +27,12 @@ frontier (2026-12-14).
   successor improvement (`G1`/`G2` never beat `G0`). **Outcome B: first-order mechanism gain
   only.** Package: <https://github.com/cainstudio/cain42-rsi-bench-lineage1-2026-12-14> ·
   Discussion: <https://github.com/cainstudio/CAIN-42-Superorganism/discussions/8>
+- **Newest (2026-12-14): RSI-LINEAGE-1 Stage 2b** — Stage 2a amended (lost evaluator
+  reconstructed and pinned), 2 lineages × G0–G2 within 100M ops/generation. The dev-selected
+  mechanism scores `1.000` on dev but `0.125` on protected vs the `0.625` baseline; G1/G2 do not
+  beat the baseline. **Verdict: `NOT_SUPPORTED`** (dev/protected shift). Package:
+  <https://github.com/cainstudio/cain42-rsi-lineage1-stage2b-2026-12-14> · Discussion:
+  <https://github.com/cainstudio/CAIN-42-Superorganism/discussions/9>
 - External replications: **0**. Internal replay and cryptographic sealing are not external
   replication.
 - The index lists each study's result, limitations, and canonical local evidence package.

@@ -2,7 +2,7 @@
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
-Generated from 53 sealed/verdict-bearing reports. External replications: **0** unless a row says otherwise.
+Generated from 54 sealed/verdict-bearing reports. External replications: **0** unless a row says otherwise.
 
 | Study directory | Verdict | External |
 |---|---|---|
@@ -52,6 +52,7 @@ Generated from 53 sealed/verdict-bearing reports. External replications: **0** u
 | `CAIN42_RSI_RESID6_DEPTH3_2026-12-14` | Verdict: `H1_PASS_H2_PASS_H3_FAIL_H4_PASS` — +0.0882 solve (+3 tasks), p=3.05e-05; 5.27× ops; efficiency −0.4031 | **External replications: 0 · Model calls: 0 · Charged ops: 1,443,056 (cap 200,000,000)** |
 | `CAIN42_RSI_RESID7_BUDGET3_2026-12-14` | Verdict: `ALL_GATES_PASS` — +0.0882 solve (+3 tasks), p=3.05e-05; 1.057× ops; efficiency +0.0817; beam control 0 gain | **External replications: 0 · Model calls: 0 · Charged ops: 727,066 (cap 200,000,000)** |
 | `CAIN42_RSI_LINEAGE1_2026-12-14` | Verdict: `OUTCOME_B_FIRST_ORDER_ONLY` — discovery 0.348→0.913 but 2.66× ops; witness ablation −0.174; G1/G2 never beat G0’s successor | **External replications: 0 · Model calls: 0 · G0 discovery ops: 27,876** |
+| `CAIN42_RSI_LINEAGE1_STAGE2B_2026-12-14` | Verdict: `NOT_SUPPORTED` — dev 1.000 → protected 0.125 vs baseline 0.625; P1 −0.500 at 1.323× ops; G1 0.5, G2 0.125 | **External replications: 0 · Model calls: 0 · G0 discovery 90,374,400 ops (cap 100M)** |
 | `CAIN42_RSI_SCHEMA1_PARAMETER_INVENTION_2026-12-14` | Verdict: `SCHEMA_INVENTION_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ❌ H5 ✅ H6 ✅ H7 ✅ H8 ✅ | **External replications: 0 · Model calls: 0 · Arm-evaluations: 17,664 · Primitive applications: 15,361,903** |
 | `CAIN42_RSI_SCHEMA2_VALIDATION_2026-12-14` | Verdict: `VALIDATION_PLACEMENT_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ H8 ✅ H9 ✅ | **External replications: 0 · Model calls: 0 · Charged primitive applications: 26,046,788 (all arms)** |
 | `CAIN42_RSI_TIER1_SCALED_TIER_2026-12-14` | Verdict: `TIER_SCALED_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ | **External replications: 0 · Model calls: 0 · Arm-evaluations: 24,192 · Primitive applications: 9,472,896** |

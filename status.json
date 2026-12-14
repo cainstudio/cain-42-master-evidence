@@ -1,6 +1,6 @@
 {
  "schema": "cain42.public_status.v1",
- "generated_at": "2026-12-14T01:43:16.442714Z",
+ "generated_at": "2026-12-14T01:43:59.355684Z",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "definition": "Governed experimental recursive-self-improvement architecture for bounded program discovery; not an AGI.",
  "external_replications": 0,
@@ -25,5 +25,258 @@
   "f=0 coincident boundary",
   "label costs explicit"
  ],
- "note": "Internal replay and cryptographic sealing are not external replication. Public visibility is not validation."
+ "note": "Mechanically generated from INDEX.md; every row traces to a sealed local package. Internal replay/sealing are not external replication.",
+ "study_count": 50,
+ "studies": [
+  {
+   "study": "CAIN42_RSI_ABSTAIN1_VERSION_SPACE_2026-12-13",
+   "verdict": "Verdict: `CALIBRATED_ABSTENTION_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**"
+  },
+  {
+   "study": "CAIN42_RSI_ADEQ1_SINGLETON_CRITICISM_2026-12-13",
+   "verdict": "Verdict: `COVERAGE_RESIDUAL_REPAIRED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7a \u2705 H7b \u274c H8 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 23,913,351 (all arms)**"
+  },
+  {
+   "study": "CAIN42_RSI_AUDIT1_ONTOLOGY_AUDIT_2026-12-14",
+   "verdict": "Verdict: `ONTOLOGY_AUDIT_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 18,119,804 (all arms)**"
+  },
+  {
+   "study": "CAIN42_RSI_AUDIT2_BAND_SYNTHESIS_2026-12-14",
+   "verdict": "Verdict: `AUDIT2_SOLVE_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 4,224 \u00b7 Primitive applications: 1,039,488**"
+  },
+  {
+   "study": "CAIN42_RSI_AUDIT2_TWO_REGIONS_2026-12-14",
+   "verdict": "Verdict: `PARTIAL` \u2014 H1 \u2705 H2 \u2705 H3 \u274c H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 18,039,892 (all arms)**"
+  },
+  {
+   "study": "CAIN42_RSI_AUDIT3_MULTI_AXIS_2026-12-14",
+   "verdict": "Verdict: `AUDIT3_MULTI_AXIS_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705 H9 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 7,488 \u00b7 Primitive applications: 1,982,208**"
+  },
+  {
+   "study": "CAIN42_RSI_AUDIT4_SCALED_SEARCH_2026-12-14",
+   "verdict": "Verdict: `SCALED_SEARCH_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 5,376 \u00b7 Primitive applications: 1,396,992**"
+  },
+  {
+   "study": "CAIN42_RSI_BOUND1_LABEL_BOUND_2026-12-14",
+   "verdict": "Verdict: `PARTIAL` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u274c H7 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 12,153,332 (all arms)**"
+  },
+  {
+   "study": "CAIN42_RSI_BOUND2_STOP_COVER_2026-12-14",
+   "verdict": "Verdict: `STOP_COVER_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u274c (descriptive)",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 13,731,032**"
+  },
+  {
+   "study": "CAIN42_RSI_BOUND3_NOERROR_BOUND_2026-12-14",
+   "verdict": "Verdict: `NO_ERROR_CERTIFICATION_BOUND_ESTABLISHED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Labels: 0 (deterministic combinatorial computation)**"
+  },
+  {
+   "study": "CAIN42_RSI_BOUND4_TIERED_COVER_2026-12-14",
+   "verdict": "Verdict: `TIERED_COVER_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 7,141,248**"
+  },
+  {
+   "study": "CAIN42_RSI_BOUND5_DETECT_SYNTH_2026-12-14",
+   "verdict": "Verdict: `DETECTION_TO_SOLVE_SUPPORTED` (scoped: bands + tail safety) \u2014 H1\u2013H6 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 10,054,656**"
+  },
+  {
+   "study": "CAIN42_RSI_BOUND6_LADDER_EDGE_2026-12-14",
+   "verdict": "Verdict: `LADDER_EDGE_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 13,492,224**"
+  },
+  {
+   "study": "CAIN42_RSI_BOUND7_HYBRID_2026-12-14",
+   "verdict": "Verdict: `HYBRID_LADDER_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u274c (cost delta)",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 13,419,648**"
+  },
+  {
+   "study": "CAIN42_RSI_BUDGET1_ADAPTIVE_2026-12-13",
+   "verdict": "Verdict: `PARTIAL` \u2014 A1 \u2705 A2 \u2705 A3 \u2705 A4 \u2705 A5 \u274c",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**"
+  },
+  {
+   "study": "CAIN42_RSI_BUDGET2_CALIBRATED_2026-12-13",
+   "verdict": "Verdict: `CALIBRATED_BUDGET_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**"
+  },
+  {
+   "study": "CAIN42_RSI_BUDGET3_QUERY_SPACE_2026-12-14",
+   "verdict": "Verdict: `QUERY_SPACE_CLOSURE_SUPPORTED` \u2014 R1\u2013R8 all pass",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**"
+  },
+  {
+   "study": "CAIN42_RSI_CERT1_CONFOUND_CONTROL_2026-12-13",
+   "verdict": "",
+   "external": ""
+  },
+  {
+   "study": "CAIN42_RSI_CERT1_SEPARATING_CERTIFICATE_2026-12-13",
+   "verdict": "Verdict: `NOT_SUPPORTED` \u2014 C1 \u274c C2 \u274c C3 \u2705 C4 \u2705 C5 \u2705 C7 \u274c \u00b7 S2 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 6,730,326 (all arms)**"
+  },
+  {
+   "study": "CAIN42_RSI_CERT2_AMBIGUITY_CERTIFICATE_2026-12-13",
+   "verdict": "Verdict: `NOT_CONFIRMED` \u2014 H1 \u2705 H2 \u274c H3 \u274c H4 \u2705 H5 \u2705 H6 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 3,606,423 (all arms)**"
+  },
+  {
+   "study": "CAIN42_RSI_COMPOSE1_2026-12-14",
+   "verdict": "Verdict: `COMPOSITION_SYNTH_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 8,504,448**"
+  },
+  {
+   "study": "CAIN42_RSI_CRITIC1_ADEQUACY_2026-12-13",
+   "verdict": "Verdict: `ADEQUACY_CRITIC_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705 \u00b7 S1 \u2705 S2 \u2705 (boundary confirmed)",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 52,183,546 (all arms, all families)**"
+  },
+  {
+   "study": "CAIN42_RSI_DECIDE1_QUERY_OR_INVENT_2026-12-13",
+   "verdict": "Verdict: `QUERY_OR_INVENT_SUPPORTED` \u2014 D1 \u2705 D2 \u2705 D3 \u2705 D4 \u2705 D5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**"
+  },
+  {
+   "study": "CAIN42_RSI_EXT1_FALSIFICATION_CONTROL_2026-12-14",
+   "verdict": "Verdict: `PILOT_FALSIFICATION_SEEDING_NOT_SUPPORTED` \u2014 H1a \u2705 H1b \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 64,213,550 (all arms, all families)**"
+  },
+  {
+   "study": "CAIN42_RSI_GATE1_TWO_LAYER_2026-12-14",
+   "verdict": "Verdict: `PARTIAL` \u2014 H1 \u2705 H2 \u2705 H3 \u274c H4 \u2705 H5 \u274c",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**"
+  },
+  {
+   "study": "CAIN42_RSI_GATE2_KEYAGNOSTIC_2026-12-14",
+   "verdict": "Verdict: `TWO_LAYER_GATE_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**"
+  },
+  {
+   "study": "CAIN42_RSI_GATE3_STRUCTURAL_2026-12-14",
+   "verdict": "Verdict: `GATE_STRUCTURAL_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**"
+  },
+  {
+   "study": "CAIN42_RSI_GRAM1_AXIS_SELECTION_2026-12-14",
+   "verdict": "Verdict: `GRAMMAR_SELECTION_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 32,512 \u00b7 Primitive applications: 6,876,810**"
+  },
+  {
+   "study": "CAIN42_RSI_GRAM2_FEATURE_COMPOSITION_2026-12-14",
+   "verdict": "Verdict: `FEATURE_COMPOSITION_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705 H9 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 52,137,025 (all arms)**"
+  },
+  {
+   "study": "CAIN42_RSI_LATTICE1_COVERAGE_2026-12-14",
+   "verdict": "Verdict: `LATTICE_EXTENSION_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 4,800 \u00b7 Primitive applications: 853,248**"
+  },
+  {
+   "study": "CAIN42_RSI_LATTICE2_GAP_CENSUS_2026-12-14",
+   "verdict": "Verdict: `GAP_CENSUS_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 7,776 \u00b7 Primitive applications: 1,293,120**"
+  },
+  {
+   "study": "CAIN42_RSI_OBS1_OBSERVABILITY_2026-12-14",
+   "verdict": "Verdict: `OBSERVABILITY_LAW_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 7,038,114 (all arms)**"
+  },
+  {
+   "study": "CAIN42_RSI_PACKAGE1_AUDIT_2026-12-14",
+   "verdict": "Verdict: `PACKAGE_AUDIT_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 (scope report)",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Packages audited: 10**"
+  },
+  {
+   "study": "CAIN42_RSI_POL1_PROBE_POLICY_2026-12-14",
+   "verdict": "Verdict: `PARTIAL` \u2014 H1 \u2705 H2 \u2705 H3 \u274c H4 \u274c H5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 16,931,576 (all arms)**"
+  },
+  {
+   "study": "CAIN42_RSI_PREFLIGHT1_GATE_2026-12-14",
+   "verdict": "Verdict: `PREFLIGHT_GATE_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Auditor calls: 80 (+2 controls)**"
+  },
+  {
+   "study": "CAIN42_RSI_PRIM2_BUDGET_FALSIFICATION_2026-12-13",
+   "verdict": "",
+   "external": ""
+  },
+  {
+   "study": "CAIN42_RSI_PRIM6_BOUNDARY_2026-12-13",
+   "verdict": "",
+   "external": "**Label:** `ADVERSARIAL_MIX_BOUNDARY_TEST` \u00b7 **External replications: 0**"
+  },
+  {
+   "study": "CAIN42_RSI_PRIM6_MIXINFER_2026-12-13",
+   "verdict": "",
+   "external": "**External replications: 0**"
+  },
+  {
+   "study": "CAIN42_RSI_PRIM6_MIXSHIFT_2026-12-13",
+   "verdict": "",
+   "external": "**External replications: 0**"
+  },
+  {
+   "study": "CAIN42_RSI_QUERY1_ACTIVE_DISAMBIG_2026-12-13",
+   "verdict": "Verdict: `PARTIAL` \u2014 Q1 \u2705 Q2 \u274c Q3 \u2705 Q4 \u274c Q5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**"
+  },
+  {
+   "study": "CAIN42_RSI_QUERY2_ELIMINATION_2026-12-13",
+   "verdict": "Verdict: `ELIMINATION_QUERY_SUPPORTED` \u2014 E1 \u2705 E2 \u2705 E3 \u2705 E4 \u2705 E5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**"
+  },
+  {
+   "study": "CAIN42_RSI_QUERY3_SCALING_2026-12-13",
+   "verdict": "Verdict: `ELIMINATION_SCALING_CHARACTERISED` \u2014 S1 \u2705 S2 \u2705 S3 \u2705 S4 \u2705 S5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**"
+  },
+  {
+   "study": "CAIN42_RSI_RESID3_2026-12-13",
+   "verdict": "Verdict: `H1_FAIL_H2_PASS_BOUNDED` \u2014 H1 \u274c H2 \u2705 (bounded) \u00b7 H3\u2013H5 NOT TESTED \u00b7 H6/H7 partial \u00b7 H8/H9 \u2705 \u00b7 H10 \u274c (0)",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged ops: 15,060,123 (estimate; cap 200,000,000)**"
+  },
+  {
+   "study": "CAIN42_RSI_SCHEMA1_PARAMETER_INVENTION_2026-12-14",
+   "verdict": "Verdict: `SCHEMA_INVENTION_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u274c H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 17,664 \u00b7 Primitive applications: 15,361,903**"
+  },
+  {
+   "study": "CAIN42_RSI_SCHEMA2_VALIDATION_2026-12-14",
+   "verdict": "Verdict: `VALIDATION_PLACEMENT_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705 H9 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 26,046,788 (all arms)**"
+  },
+  {
+   "study": "CAIN42_RSI_TIER1_SCALED_TIER_2026-12-14",
+   "verdict": "Verdict: `TIER_SCALED_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 24,192 \u00b7 Primitive applications: 9,472,896**"
+  },
+  {
+   "study": "CAIN42_RSI_TIER2_AUDIT_ORDER_2026-12-14",
+   "verdict": "Verdict: `AUDIT_ORDER_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 9,216 \u00b7 Primitive applications: 3,043,584**"
+  },
+  {
+   "study": "CAIN42_RSI_VALID1_FALSIFICATION_GATE_2026-12-14",
+   "verdict": "Verdict: `VALIDITY_GATE_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H4b \u2705 H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 40,448 \u00b7 Primitive applications: 27,347,594**"
+  },
+  {
+   "study": "CAIN42_RSI_XFER1_STRING_TRANSFER_2026-12-14",
+   "verdict": "Verdict: `NOT_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u274c H6 \u2705 H7 \u2705 H8 \u274c",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 24,384 \u00b7 Primitive applications: 8,333,532**"
+  },
+  {
+   "study": "CAIN42_RSI_XFER2_GRAPH_TRANSFER_2026-12-14",
+   "verdict": "Verdict: `TRANSFER2_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 24,384 \u00b7 Primitive applications: 8,888,360**"
+  }
+ ]
 }

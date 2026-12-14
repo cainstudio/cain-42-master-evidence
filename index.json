@@ -1,6 +1,6 @@
 {
  "schema": "cain42.public_evidence_index.v1",
- "generated_at": "2026-12-14T02:20:00.000000Z",
+ "generated_at": "2026-12-14T02:45:00.000000Z",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "note": "Report-derived index; every entry links to a local sealed package, not externally replicated.",
  "studies": [
@@ -311,6 +311,13 @@
    "verdict": "**Verdict:** **`H1_PASS_H2_PASS_H3_FAIL_H4_PASS`** \u2014 +0.0882 solve (+3 tasks), p=3.05e-05; 5.27x ops; efficiency -0.4031",
    "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged ops: 1,443,056 (cap 200,000,000)**",
    "commit": "68160e44e"
+  },
+  {
+   "dir": "CAIN42_RSI_RESID7_BUDGET3_2026-12-14",
+   "title": "RSI-RESID-7 \u2014 budgeted depth-3: capability and efficiency gains against a compute-matched control",
+   "verdict": "**Verdict:** **`ALL_GATES_PASS`** \u2014 +0.0882 solve (+3 tasks), p=3.05e-05; 1.057x ops; efficiency +0.0817; generic beam control 0 gain",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged ops: 727,066 (cap 200,000,000)**",
+   "commit": "0a293865e"
   },
   {
    "dir": "CAIN42_RSI_SCHEMA1_PARAMETER_INVENTION_2026-12-14",

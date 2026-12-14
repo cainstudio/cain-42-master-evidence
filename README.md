@@ -17,6 +17,11 @@ frontier (2026-12-14).
   solve `0.8529 → 0.9412` (`+3` tasks, `p=3.05e-05`) at `5.27×` ops. **Efficiency FAIL** (`−0.4031`);
   capability-only. Package: <https://github.com/cainstudio/cain42-rsi-resid6-2026-12-14> ·
   Discussion: <https://github.com/cainstudio/CAIN-42-Superorganism/discussions/6>
+- **Newest (2026-12-14): RSI-RESID-7** — budgeted depth-3 keeps the `+3` solves and cuts cost
+  from `5.27×` to `1.057×`: solve `0.8529 → 0.9412` (`p=3.05e-05`), efficiency `+0.0817`, and a
+  compute-matched generic beam gains `0`. Package:
+  <https://github.com/cainstudio/cain42-rsi-resid7-2026-12-14> · Discussion:
+  <https://github.com/cainstudio/CAIN-42-Superorganism/discussions/7>
 - External replications: **0**. Internal replay and cryptographic sealing are not external
   replication.
 - The index lists each study's result, limitations, and canonical local evidence package.

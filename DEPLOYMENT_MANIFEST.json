@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.public_deployment_manifest.v1",
+ "generated_at": "2026-12-14T00:00:00Z",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "scope": "minimal verified master index; not the full evidence archive",
+ "latest_verified": ["RSI-BOUND-6-LADDER-EDGE", "RSI-BOUND-7-HYBRID"],
+ "external_replications": 0,
+ "scientific_status": "AGI NOT ESTABLISHED; RSI EXPERIMENTAL; LEVEL E NOT ESTABLISHED",
+ "deployment": {"github_repo": "cainstudio/cain-42-master-evidence", "huggingface": "not deployed in this pass", "homepages": "not modified in this pass"},
+ "blockers": ["full ~1000-directory secret/PII scan not completed", "cross-surface consistency audit not completed"]
+}

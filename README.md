@@ -13,6 +13,10 @@ frontier (2026-12-14).
   Follow-up pilots RESID-4/5 are partial (registration refused). Package:
   <https://github.com/cainstudio/cain42-rsi-resid3-2026-12-13> · Discussion:
   <https://github.com/cainstudio/CAIN-42-Superorganism/discussions/5>
+- **Newest (2026-12-14): RSI-RESID-6** — depth-3 composition breaks the static solve ceiling:
+  solve `0.8529 → 0.9412` (`+3` tasks, `p=3.05e-05`) at `5.27×` ops. **Efficiency FAIL** (`−0.4031`);
+  capability-only. Package: <https://github.com/cainstudio/cain42-rsi-resid6-2026-12-14> ·
+  Discussion: <https://github.com/cainstudio/CAIN-42-Superorganism/discussions/6>
 - External replications: **0**. Internal replay and cryptographic sealing are not external
   replication.
 - The index lists each study's result, limitations, and canonical local evidence package.

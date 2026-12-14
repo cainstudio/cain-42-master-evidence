@@ -1,6 +1,6 @@
 {
  "schema": "cain42.public_evidence_index.v1",
- "generated_at": "2026-12-14T01:40:00.000000Z",
+ "generated_at": "2026-12-14T02:20:00.000000Z",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "note": "Report-derived index; every entry links to a local sealed package, not externally replicated.",
  "studies": [
@@ -304,6 +304,13 @@
    "verdict": "**Verdict:** **`H1_FAIL_H2_PASS_BOUNDED`** \u2014 H1 \u274c H2 \u2705 (bounded) \u00b7 H3\u2013H5 NOT TESTED \u00b7 H6/H7 partial \u00b7 H8/H9 \u2705 \u00b7 H10 \u274c (0)",
    "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged ops: 15,060,123 (estimate; cap 200,000,000)**",
    "commit": "cc05d83d0"
+  },
+  {
+   "dir": "CAIN42_RSI_RESID6_DEPTH3_2026-12-14",
+   "title": "RSI-RESID-6 \u2014 depth-3 composition breaks the static solve ceiling (capability-only)",
+   "verdict": "**Verdict:** **`H1_PASS_H2_PASS_H3_FAIL_H4_PASS`** \u2014 +0.0882 solve (+3 tasks), p=3.05e-05; 5.27x ops; efficiency -0.4031",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged ops: 1,443,056 (cap 200,000,000)**",
+   "commit": "68160e44e"
   },
   {
    "dir": "CAIN42_RSI_SCHEMA1_PARAMETER_INVENTION_2026-12-14",

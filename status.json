@@ -1,0 +1,29 @@
+{
+ "schema": "cain42.public_status.v1",
+ "generated_at": "2026-12-14T01:43:16.442714Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "definition": "Governed experimental recursive-self-improvement architecture for bounded program discovery; not an AGI.",
+ "external_replications": 0,
+ "latest": {
+  "RSI-BOUND-6": {
+   "verdict": "LADDER_EDGE_SUPPORTED",
+   "pooled_declared_solve": 1.0,
+   "large_tails_solve": 1.0
+  },
+  "RSI-BOUND-7": {
+   "verdict": "HYBRID_LADDER_SUPPORTED",
+   "large_tails_solve": 1.0,
+   "h6_cost": "FAILED (delta +2.0 > +1.5)"
+  }
+ },
+ "canonical_index": "https://github.com/cainstudio/cain-42-master-evidence/blob/master/INDEX.md",
+ "canonical_definition": "https://github.com/cainstudio/cain-42-master-evidence/blob/master/WHAT_IS_CAIN42.md",
+ "limitations": [
+  "constructed families",
+  "declared grammars/ontologies",
+  "no external replication",
+  "f=0 coincident boundary",
+  "label costs explicit"
+ ],
+ "note": "Internal replay and cryptographic sealing are not external replication. Public visibility is not validation."
+}

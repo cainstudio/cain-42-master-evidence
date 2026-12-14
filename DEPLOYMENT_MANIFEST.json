@@ -1,11 +1,24 @@
 {
  "schema": "cain42.public_deployment_manifest.v1",
  "generated_at": "2026-12-14T00:00:00Z",
- "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "scope": "minimal verified master index; not the full evidence archive",
- "latest_verified": ["RSI-BOUND-6-LADDER-EDGE", "RSI-BOUND-7-HYBRID"],
+ "latest_verified": [
+  "RSI-BOUND-6-LADDER-EDGE",
+  "RSI-BOUND-7-HYBRID"
+ ],
  "external_replications": 0,
  "scientific_status": "AGI NOT ESTABLISHED; RSI EXPERIMENTAL; LEVEL E NOT ESTABLISHED",
- "deployment": {"github_repo": "cainstudio/cain-42-master-evidence", "huggingface": "not deployed in this pass", "homepages": "not modified in this pass"},
- "blockers": ["full ~1000-directory secret/PII scan not completed", "cross-surface consistency audit not completed"]
+ "deployment": {
+  "github_repo": "https://github.com/cainstudio/cain-42-master-evidence",
+  "github_commit": "e011c8c",
+  "huggingface_dataset": "https://huggingface.co/datasets/vicentenoriega/cain42-master-evidence",
+  "huggingface_commit": "f2f6939306da7996ba51eaa0fdd8a64b4a07a8cb",
+  "status": "INDEX_DEPLOYED; HOMEPAGES_OBSERVATORY_NOT_UPDATED"
+ },
+ "blockers": [
+  "homepages/observatory are separate surfaces requiring individual audit and deployment",
+  "full ~1000-directory secret/PII scan and cross-surface consistency audit not completed"
+ ],
+ "studies_indexed": 49
 }

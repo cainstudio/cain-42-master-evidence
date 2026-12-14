@@ -1,0 +1,351 @@
+{
+ "schema": "cain42.public_evidence_index.v1",
+ "generated_at": "2026-12-14T01:15:32.291264Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "note": "Report-derived index; every entry links to a local sealed package, not externally replicated.",
+ "studies": [
+  {
+   "dir": "CAIN42_RSI_ABSTAIN1_VERSION_SPACE_2026-12-13",
+   "title": "RSI-ABSTAIN-1 \u2014 version-space disagreement turns silent induction failures into abstentions",
+   "verdict": "**Verdict:** **`CALIBRATED_ABSTENTION_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_ADEQ1_SINGLETON_CRITICISM_2026-12-13",
+   "title": "RSI-ADEQ-1 \u2014 singleton criticism: the CERT residual is coverage failure, not irreducible class-adequacy",
+   "verdict": "**Verdict:** **`COVERAGE_RESIDUAL_REPAIRED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7a \u2705 H7b \u274c H8 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 23,913,351 (all arms)**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_AUDIT1_ONTOLOGY_AUDIT_2026-12-14",
+   "title": "RSI-AUDIT-1 \u2014 ontology-complement audit: undeclared-type silence becomes safe refusal",
+   "verdict": "**Verdict:** **`ONTOLOGY_AUDIT_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 18,119,804 (all arms)**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_AUDIT2_BAND_SYNTHESIS_2026-12-14",
+   "title": "RSI-AUDIT-2 \u2014 the audit witness is enough to construct the undeclared band; exact synthesis costs O(log range) labels, not two",
+   "verdict": "**Verdict:** **`AUDIT2_SOLVE_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 4,224 \u00b7 Primitive applications: 1,039,488**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_AUDIT2_TWO_REGIONS_2026-12-14",
+   "title": "RSI-AUDIT-2 \u2014 two hidden-region types: candidate-complement vs cover-complement, and no universal audit",
+   "verdict": "**Verdict:** **`PARTIAL`** \u2014 H1 \u2705 H2 \u2705 H3 \u274c H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 18,039,892 (all arms)**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_AUDIT3_MULTI_AXIS_2026-12-14",
+   "title": "RSI-AUDIT-3 \u2014 the witness identifies the divergence axis; length and magnitude bands are both constructible, unions are refused",
+   "verdict": "**Verdict:** **`AUDIT3_MULTI_AXIS_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705 H9 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 7,488 \u00b7 Primitive applications: 1,982,208**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_AUDIT4_SCALED_SEARCH_2026-12-14",
+   "title": "RSI-AUDIT-4 \u2014 the magnitude search range is a controllable cost driver: witness-scaling cuts 4\u20137 labels with no solve change",
+   "verdict": "**Verdict:** **`SCALED_SEARCH_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 5,376 \u00b7 Primitive applications: 1,396,992**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_BOUND1_LABEL_BOUND_2026-12-14",
+   "title": "RSI-BOUND-1 \u2014 exact belief-state cover: a 4-label universal cover of the declared error ontology, bounded by ontology shift",
+   "verdict": "**Verdict:** **`PARTIAL`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u274c H7 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 12,153,332 (all arms)**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_BOUND2_STOP_COVER_2026-12-14",
+   "title": "RSI-BOUND-2 \u2014 stop-action belief-state cover: closing the no-error label gap without early stopping",
+   "verdict": "**Verdict:** **`STOP_COVER_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 **H7 \u274c** (descriptive)",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 13,731,032**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_BOUND3_NOERROR_BOUND_2026-12-14",
+   "title": "RSI-BOUND-3 \u2014 no-error certification costs four labels under the declared ontology",
+   "verdict": "**Verdict:** **`NO_ERROR_CERTIFICATION_BOUND_ESTABLISHED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Labels: 0 (deterministic combinatorial computation)**",
+   "commit": "0b111111111"
+  },
+  {
+   "dir": "CAIN42_RSI_BOUND4_TIERED_COVER_2026-12-14",
+   "title": "RSI-BOUND-4 \u2014 cost-aware tier: 4-label cover first, witness synthesis on cover silence",
+   "verdict": "**Verdict:** **`TIERED_COVER_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 7,141,248**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_BOUND5_DETECT_SYNTH_2026-12-14",
+   "title": "RSI-BOUND-5 \u2014 detection-to-solve: witness synthesis solves declared bands and most tails",
+   "verdict": "**Verdict:** **`DETECTION_TO_SOLVE_SUPPORTED`** (scoped: bands + tail safety) \u2014 H1\u2013H6 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 10,054,656**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_BOUND6_LADDER_EDGE_2026-12-14",
+   "title": "RSI-BOUND-6 \u2014 magnitude-ladder closure: pooled 0.833 \u2192 1.000, large tails 0 \u2192 1.000, at 31\u201339 labels",
+   "verdict": "**Verdict:** **`LADDER_EDGE_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 13,492,224**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_BOUND7_HYBRID_2026-12-14",
+   "title": "RSI-BOUND-7 \u2014 hybrid ladder closes the scaled `MAG60_72` miss at 33 labels",
+   "verdict": "**Verdict:** **`HYBRID_LADDER_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 **H6 \u274c** (cost delta)",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 13,419,648**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_BUDGET1_ADAPTIVE_2026-12-13",
+   "title": "RSI-BUDGET-1 \u2014 a version-space budget rule prevents the fixed-budget collapse, but `log2(C0)` is not always sufficient",
+   "verdict": "**Verdict:** **`PARTIAL`** \u2014 A1 \u2705 A2 \u2705 A3 \u2705 A4 \u2705 **A5 \u274c**",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_BUDGET2_CALIBRATED_2026-12-13",
+   "title": "RSI-BUDGET-2 \u2014 a calibrated expected-depth budget cuts planned queries 32 % and makes the log rule safe",
+   "verdict": "**Verdict:** **`CALIBRATED_BUDGET_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**",
+   "commit": "7ab229323"
+  },
+  {
+   "dir": "CAIN42_RSI_BUDGET3_QUERY_SPACE_2026-12-14",
+   "title": "RSI-BUDGET-3 \u2014 identify in the query space, not in a probe sample",
+   "verdict": "**Verdict:** **`QUERY_SPACE_CLOSURE_SUPPORTED`** \u2014 R1\u2013R8 all pass",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**",
+   "commit": "f80b6a06e"
+  },
+  {
+   "dir": "CAIN42_RSI_CERT1_CONFOUND_CONTROL_2026-12-13",
+   "title": "RSI-CERT-1 supplementary control \u2014 the PRIOR gap is probe coverage, not the revision budget",
+   "verdict": "",
+   "external": "",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_CERT1_SEPARATING_CERTIFICATE_2026-12-13",
+   "title": "RSI-CERT-1 \u2014 separating certificates: the masquerade hypothesis failed; coverage and class-adequacy were separated",
+   "verdict": "**Verdict:** **`NOT_SUPPORTED`** \u2014 C1 \u274c C2 \u274c C3 \u2705 C4 \u2705 C5 \u2705 C7 \u274c \u00b7 S2 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 6,730,326 (all arms)**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_CERT2_AMBIGUITY_CERTIFICATE_2026-12-13",
+   "title": "RSI-CERT-2 \u2014 fresh-seed confirmation: the in-base effect did not confirm; declared-domain coverage replicated",
+   "verdict": "**Verdict:** **`NOT_CONFIRMED`** \u2014 H1 \u2705 H2 \u274c H3 \u274c H4 \u2705 H5 \u2705 H6 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 3,606,423 (all arms)**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_COMPOSE1_2026-12-14",
+   "title": "RSI-COMPOSE-1 \u2014 two-axis audit diagnoses and synthesizes unions and intersections",
+   "verdict": "**Verdict:** **`COMPOSITION_SYNTH_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 8,504,448**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_CRITIC1_ADEQUACY_2026-12-13",
+   "title": "RSI-CRITIC-1 \u2014 adequacy-conditioned commitment: a broader-class critic removes the silent false commits a certificate cannot see",
+   "verdict": "**Verdict:** **`ADEQUACY_CRITIC_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705 \u00b7 S1 \u2705 S2 \u2705 (boundary confirmed)",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 52,183,546 (all arms, all families)**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_DECIDE1_QUERY_OR_INVENT_2026-12-13",
+   "title": "RSI-DECIDE-1 \u2014 query or invent? A diagnosed meta-decision beats both always-query and always-invent",
+   "verdict": "**Verdict:** **`QUERY_OR_INVENT_SUPPORTED`** \u2014 D1 \u2705 D2 \u2705 D3 \u2705 D4 \u2705 D5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_EXT1_FALSIFICATION_CONTROL_2026-12-14",
+   "title": "RSI-EXT-1 \u2014 the pilot's 85/85 is a minimality prior, not falsification seeding",
+   "verdict": "**Verdict:** **`PILOT_FALSIFICATION_SEEDING_NOT_SUPPORTED`** \u2014 H1a \u2705 H1b \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 64,213,550 (all arms, all families)**",
+   "commit": "e4f8df95d"
+  },
+  {
+   "dir": "CAIN42_RSI_GATE1_TWO_LAYER_2026-12-14",
+   "title": "RSI-GATE-1 \u2014 two-layer gate: provenance and code layers pass; the semantic floor check is key-dependent",
+   "verdict": "**Verdict:** **`PARTIAL`** \u2014 H1 \u2705 H2 \u2705 H3 \u274c H4 \u2705 H5 \u274c",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_GATE2_KEYAGNOSTIC_2026-12-14",
+   "title": "RSI-GATE-2 \u2014 key-agnostic two-layer gate closes the GATE-1 floor miss",
+   "verdict": "**Verdict:** **`TWO_LAYER_GATE_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_GATE3_STRUCTURAL_2026-12-14",
+   "title": "RSI-GATE-3 \u2014 structural diversity: the two-layer gate generalizes across three package schemas",
+   "verdict": "**Verdict:** **`GATE_STRUCTURAL_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_GRAM1_AXIS_SELECTION_2026-12-14",
+   "title": "RSI-GRAM-1 \u2014 a declared ladder battery selects the right axis and refuses undeclared axes",
+   "verdict": "**Verdict:** **`GRAMMAR_SELECTION_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 32,512 \u00b7 Primitive applications: 6,876,810**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_GRAM2_FEATURE_COMPOSITION_2026-12-14",
+   "title": "RSI-GRAM-2 \u2014 feature-composition invention: a designed battery identifies held-out support axes",
+   "verdict": "**Verdict:** **`FEATURE_COMPOSITION_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705 H9 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 52,137,025 (all arms)**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_LATTICE1_COVERAGE_2026-12-14",
+   "title": "RSI-LATTICE-1 \u2014 the declared probe grid is the capability boundary: a cover-silent band is a silent false commit, and declaring it closes the gap",
+   "verdict": "**Verdict:** **`LATTICE_EXTENSION_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 4,800 \u00b7 Primitive applications: 853,248**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_LATTICE2_GAP_CENSUS_2026-12-14",
+   "title": "RSI-LATTICE-2 \u2014 the declaration's blind spots are the interior lattice gaps: 14 of 16 are silent false commits",
+   "verdict": "**Verdict:** **`GAP_CENSUS_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 7,776 \u00b7 Primitive applications: 1,293,120**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_OBS1_OBSERVABILITY_2026-12-14",
+   "title": "RSI-OBS-1 \u2014 observability of class error: support mass, probe design, and the f = 0 limit",
+   "verdict": "**Verdict:** **`OBSERVABILITY_LAW_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 7,038,114 (all arms)**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_PACKAGE1_AUDIT_2026-12-14",
+   "title": "RSI-PACKAGE-1 \u2014 package-level prereg audit detects 3/3 historical invalid attempts, with a provenance/scope boundary",
+   "verdict": "**Verdict:** **`PACKAGE_AUDIT_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 (scope report)",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Packages audited: 10**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_POL1_PROBE_POLICY_2026-12-14",
+   "title": "RSI-POL-1 \u2014 probe policy under unidentifiable alignment: the fixed hedge is detection-near-optimal but label-expensive",
+   "verdict": "**Verdict:** **`PARTIAL`** \u2014 H1 \u2705 H2 \u2705 H3 \u274c H4 \u274c H5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 16,931,576 (all arms)**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_PREFLIGHT1_GATE_2026-12-14",
+   "title": "RSI-PREFLIGHT-1 \u2014 a preflight validity gate catches the invalidation types that have actually occurred",
+   "verdict": "**Verdict:** **`PREFLIGHT_GATE_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Auditor calls: 80 (+2 controls)**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_PRIM2_BUDGET_FALSIFICATION_2026-12-13",
+   "title": "PRIM-2 budget falsification \u2014 the representational gap is structural, not budgetary",
+   "verdict": "",
+   "external": "",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_PRIM6_BOUNDARY_2026-12-13",
+   "title": "PRIM-6 boundary test \u2014 the mix-invariant policy has a cost boundary, and mix-conditioning has real signal",
+   "verdict": "",
+   "external": "**Label:** `ADVERSARIAL_MIX_BOUNDARY_TEST` \u00b7 **External replications: 0**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_PRIM6_MIXINFER_2026-12-13",
+   "title": "PRIM-6 mix inference \u2014 label-free statistics do not recover the mix-specific policy",
+   "verdict": "",
+   "external": "**External replications: 0**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_PRIM6_MIXSHIFT_2026-12-13",
+   "title": "PRIM-6 mix-shift audit \u2014 the learned third-order policy is mix-invariant, not mix-adaptive",
+   "verdict": "",
+   "external": "**External replications: 0**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_QUERY1_ACTIVE_DISAMBIG_2026-12-13",
+   "title": "RSI-QUERY-1 \u2014 active experiment design resolves underdetermined programs in \u22643 queries",
+   "verdict": "**Verdict:** **`PARTIAL`** \u2014 Q1 \u2705 Q2 \u274c Q3 \u2705 Q4 \u274c Q5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_QUERY2_ELIMINATION_2026-12-13",
+   "title": "RSI-QUERY-2 \u2014 elimination-designed queries identify an underdetermined program in one step",
+   "verdict": "**Verdict:** **`ELIMINATION_QUERY_SUPPORTED`** \u2014 E1 \u2705 E2 \u2705 E3 \u2705 E4 \u2705 E5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**",
+   "commit": "2c115f2cf"
+  },
+  {
+   "dir": "CAIN42_RSI_QUERY3_SCALING_2026-12-13",
+   "title": "RSI-QUERY-3 \u2014 elimination-designed queries scale only to a few queries: the one-query advantage is a small-space effect",
+   "verdict": "**Verdict:** **`ELIMINATION_SCALING_CHARACTERISED`** \u2014 S1 \u2705 S2 \u2705 S3 \u2705 S4 \u2705 S5 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0**",
+   "commit": "2f2a5af60"
+  },
+  {
+   "dir": "CAIN42_RSI_SCHEMA1_PARAMETER_INVENTION_2026-12-14",
+   "title": "RSI-SCHEMA-1 \u2014 schema-conditioned invention solves the outside-class boundary, and moves it to the schema library",
+   "verdict": "**Verdict:** **`SCHEMA_INVENTION_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 **H4 \u274c** H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 17,664 \u00b7 Primitive applications: 15,361,903**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_SCHEMA2_VALIDATION_2026-12-14",
+   "title": "RSI-SCHEMA-2 \u2014 validation placement, not probe count, detects schema misspecification",
+   "verdict": "**Verdict:** **`VALIDATION_PLACEMENT_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705 H9 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Charged primitive applications: 26,046,788 (all arms)**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_TIER1_SCALED_TIER_2026-12-14",
+   "title": "RSI-TIER-1 \u2014 the cost-aware tier inherits the scaled search: held-out bands at 28.5 labels, declared path unchanged",
+   "verdict": "**Verdict:** **`TIER_SCALED_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 24,192 \u00b7 Primitive applications: 9,472,896**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_TIER2_AUDIT_ORDER_2026-12-14",
+   "title": "RSI-TIER-2 \u2014 audit order cuts both band and no-error cost; the \u22646-label target is impossible for four cells",
+   "verdict": "**Verdict:** **`AUDIT_ORDER_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 9,216 \u00b7 Primitive applications: 3,043,584**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_VALID1_FALSIFICATION_GATE_2026-12-14",
+   "title": "RSI-VALID-1 \u2014 the masquerade residual is a missing falsification test, not irreducible class inadequacy",
+   "verdict": "**Verdict:** **`VALIDITY_GATE_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H4b \u2705 H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 40,448 \u00b7 Primitive applications: 27,347,594**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_XFER1_STRING_TRANSFER_2026-12-14",
+   "title": "RSI-XFER-1 \u2014 the selection/refusal mechanism transfers to strings; the integer-calibrated controls do not",
+   "verdict": "**Verdict:** **`NOT_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 **H5 \u274c H6 \u2705 H7 \u2705 H8 \u274c**",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 24,384 \u00b7 Primitive applications: 8,333,532**",
+   "commit": ""
+  },
+  {
+   "dir": "CAIN42_RSI_XFER2_GRAPH_TRANSFER_2026-12-14",
+   "title": "RSI-XFER-2 \u2014 the corrected selection/refusal protocol transfers prospectively to graphs, and the hidden-only boundary is real",
+   "verdict": "**Verdict:** **`TRANSFER2_SUPPORTED`** \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705",
+   "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 24,384 \u00b7 Primitive applications: 8,888,360**",
+   "commit": ""
+  }
+ ]
+}

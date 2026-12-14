@@ -1,63 +1,59 @@
-# CAIN-42 MASTER EVIDENCE INDEX (2026-12-14)
+# CAIN-42 Public Evidence Index
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
-This is the canonical local index for the current verified frontier. It is **publication-ready but
-not externally deployed** in this execution; see the deployment manifest for exact blockers.
+Generated from 49 sealed/verdict-bearing reports. External replications: **0** unless a row says otherwise.
 
-## 1. Current verified frontier
+| Study directory | Verdict | External |
+|---|---|---|
+| `CAIN42_RSI_ABSTAIN1_VERSION_SPACE_2026-12-13` | Verdict: `CALIBRATED_ABSTENTION_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ | **External replications: 0 · Model calls: 0** |
+| `CAIN42_RSI_ADEQ1_SINGLETON_CRITICISM_2026-12-13` | Verdict: `COVERAGE_RESIDUAL_REPAIRED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7a ✅ H7b ❌ H8 ✅ | **External replications: 0 · Model calls: 0 · Charged primitive applications: 23,913,351 (all arms)** |
+| `CAIN42_RSI_AUDIT1_ONTOLOGY_AUDIT_2026-12-14` | Verdict: `ONTOLOGY_AUDIT_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ | **External replications: 0 · Model calls: 0 · Charged primitive applications: 18,119,804 (all arms)** |
+| `CAIN42_RSI_AUDIT2_BAND_SYNTHESIS_2026-12-14` | Verdict: `AUDIT2_SOLVE_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ H8 ✅ | **External replications: 0 · Model calls: 0 · Arm-evaluations: 4,224 · Primitive applications: 1,039,488** |
+| `CAIN42_RSI_AUDIT2_TWO_REGIONS_2026-12-14` | Verdict: `PARTIAL` — H1 ✅ H2 ✅ H3 ❌ H4 ✅ H5 ✅ H6 ✅ H7 ✅ | **External replications: 0 · Model calls: 0 · Charged primitive applications: 18,039,892 (all arms)** |
+| `CAIN42_RSI_AUDIT3_MULTI_AXIS_2026-12-14` | Verdict: `AUDIT3_MULTI_AXIS_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ H8 ✅ H9 ✅ | **External replications: 0 · Model calls: 0 · Arm-evaluations: 7,488 · Primitive applications: 1,982,208** |
+| `CAIN42_RSI_AUDIT4_SCALED_SEARCH_2026-12-14` | Verdict: `SCALED_SEARCH_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ | **External replications: 0 · Model calls: 0 · Arm-evaluations: 5,376 · Primitive applications: 1,396,992** |
+| `CAIN42_RSI_BOUND1_LABEL_BOUND_2026-12-14` | Verdict: `PARTIAL` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ❌ H7 ✅ | **External replications: 0 · Model calls: 0 · Charged primitive applications: 12,153,332 (all arms)** |
+| `CAIN42_RSI_BOUND2_STOP_COVER_2026-12-14` | Verdict: `STOP_COVER_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ❌ (descriptive) | **External replications: 0 · Model calls: 0 · Charged primitive applications: 13,731,032** |
+| `CAIN42_RSI_BOUND3_NOERROR_BOUND_2026-12-14` | Verdict: `NO_ERROR_CERTIFICATION_BOUND_ESTABLISHED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ | **External replications: 0 · Model calls: 0 · Labels: 0 (deterministic combinatorial computation)** |
+| `CAIN42_RSI_BOUND4_TIERED_COVER_2026-12-14` | Verdict: `TIERED_COVER_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ | **External replications: 0 · Model calls: 0 · Charged primitive applications: 7,141,248** |
+| `CAIN42_RSI_BOUND5_DETECT_SYNTH_2026-12-14` | Verdict: `DETECTION_TO_SOLVE_SUPPORTED` (scoped: bands + tail safety) — H1–H6 ✅ | **External replications: 0 · Model calls: 0 · Charged primitive applications: 10,054,656** |
+| `CAIN42_RSI_BOUND6_LADDER_EDGE_2026-12-14` | Verdict: `LADDER_EDGE_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ | **External replications: 0 · Model calls: 0 · Charged primitive applications: 13,492,224** |
+| `CAIN42_RSI_BOUND7_HYBRID_2026-12-14` | Verdict: `HYBRID_LADDER_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ❌ (cost delta) | **External replications: 0 · Model calls: 0 · Charged primitive applications: 13,419,648** |
+| `CAIN42_RSI_BUDGET1_ADAPTIVE_2026-12-13` | Verdict: `PARTIAL` — A1 ✅ A2 ✅ A3 ✅ A4 ✅ A5 ❌ | **External replications: 0 · Model calls: 0** |
+| `CAIN42_RSI_BUDGET2_CALIBRATED_2026-12-13` | Verdict: `CALIBRATED_BUDGET_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ | **External replications: 0 · Model calls: 0** |
+| `CAIN42_RSI_BUDGET3_QUERY_SPACE_2026-12-14` | Verdict: `QUERY_SPACE_CLOSURE_SUPPORTED` — R1–R8 all pass | **External replications: 0 · Model calls: 0** |
+| `CAIN42_RSI_CERT1_CONFOUND_CONTROL_2026-12-13` |  |  |
+| `CAIN42_RSI_CERT1_SEPARATING_CERTIFICATE_2026-12-13` | Verdict: `NOT_SUPPORTED` — C1 ❌ C2 ❌ C3 ✅ C4 ✅ C5 ✅ C7 ❌ · S2 ✅ | **External replications: 0 · Model calls: 0 · Charged primitive applications: 6,730,326 (all arms)** |
+| `CAIN42_RSI_CERT2_AMBIGUITY_CERTIFICATE_2026-12-13` | Verdict: `NOT_CONFIRMED` — H1 ✅ H2 ❌ H3 ❌ H4 ✅ H5 ✅ H6 ✅ | **External replications: 0 · Model calls: 0 · Charged primitive applications: 3,606,423 (all arms)** |
+| `CAIN42_RSI_COMPOSE1_2026-12-14` | Verdict: `COMPOSITION_SYNTH_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ | **External replications: 0 · Model calls: 0 · Charged primitive applications: 8,504,448** |
+| `CAIN42_RSI_CRITIC1_ADEQUACY_2026-12-13` | Verdict: `ADEQUACY_CRITIC_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ · S1 ✅ S2 ✅ (boundary confirmed) | **External replications: 0 · Model calls: 0 · Charged primitive applications: 52,183,546 (all arms, all families)** |
+| `CAIN42_RSI_DECIDE1_QUERY_OR_INVENT_2026-12-13` | Verdict: `QUERY_OR_INVENT_SUPPORTED` — D1 ✅ D2 ✅ D3 ✅ D4 ✅ D5 ✅ | **External replications: 0 · Model calls: 0** |
+| `CAIN42_RSI_EXT1_FALSIFICATION_CONTROL_2026-12-14` | Verdict: `PILOT_FALSIFICATION_SEEDING_NOT_SUPPORTED` — H1a ✅ H1b ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ | **External replications: 0 · Model calls: 0 · Charged primitive applications: 64,213,550 (all arms, all families)** |
+| `CAIN42_RSI_GATE1_TWO_LAYER_2026-12-14` | Verdict: `PARTIAL` — H1 ✅ H2 ✅ H3 ❌ H4 ✅ H5 ❌ | **External replications: 0 · Model calls: 0** |
+| `CAIN42_RSI_GATE2_KEYAGNOSTIC_2026-12-14` | Verdict: `TWO_LAYER_GATE_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ | **External replications: 0 · Model calls: 0** |
+| `CAIN42_RSI_GATE3_STRUCTURAL_2026-12-14` | Verdict: `GATE_STRUCTURAL_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ | **External replications: 0 · Model calls: 0** |
+| `CAIN42_RSI_GRAM1_AXIS_SELECTION_2026-12-14` | Verdict: `GRAMMAR_SELECTION_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ H8 ✅ | **External replications: 0 · Model calls: 0 · Arm-evaluations: 32,512 · Primitive applications: 6,876,810** |
+| `CAIN42_RSI_GRAM2_FEATURE_COMPOSITION_2026-12-14` | Verdict: `FEATURE_COMPOSITION_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ H8 ✅ H9 ✅ | **External replications: 0 · Model calls: 0 · Charged primitive applications: 52,137,025 (all arms)** |
+| `CAIN42_RSI_LATTICE1_COVERAGE_2026-12-14` | Verdict: `LATTICE_EXTENSION_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ | **External replications: 0 · Model calls: 0 · Arm-evaluations: 4,800 · Primitive applications: 853,248** |
+| `CAIN42_RSI_LATTICE2_GAP_CENSUS_2026-12-14` | Verdict: `GAP_CENSUS_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ | **External replications: 0 · Model calls: 0 · Arm-evaluations: 7,776 · Primitive applications: 1,293,120** |
+| `CAIN42_RSI_OBS1_OBSERVABILITY_2026-12-14` | Verdict: `OBSERVABILITY_LAW_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ H8 ✅ | **External replications: 0 · Model calls: 0 · Charged primitive applications: 7,038,114 (all arms)** |
+| `CAIN42_RSI_PACKAGE1_AUDIT_2026-12-14` | Verdict: `PACKAGE_AUDIT_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ (scope report) | **External replications: 0 · Model calls: 0 · Packages audited: 10** |
+| `CAIN42_RSI_POL1_PROBE_POLICY_2026-12-14` | Verdict: `PARTIAL` — H1 ✅ H2 ✅ H3 ❌ H4 ❌ H5 ✅ | **External replications: 0 · Model calls: 0 · Charged primitive applications: 16,931,576 (all arms)** |
+| `CAIN42_RSI_PREFLIGHT1_GATE_2026-12-14` | Verdict: `PREFLIGHT_GATE_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ | **External replications: 0 · Model calls: 0 · Auditor calls: 80 (+2 controls)** |
+| `CAIN42_RSI_PRIM2_BUDGET_FALSIFICATION_2026-12-13` |  |  |
+| `CAIN42_RSI_PRIM6_BOUNDARY_2026-12-13` |  | **Label:** `ADVERSARIAL_MIX_BOUNDARY_TEST` · **External replications: 0** |
+| `CAIN42_RSI_PRIM6_MIXINFER_2026-12-13` |  | **External replications: 0** |
+| `CAIN42_RSI_PRIM6_MIXSHIFT_2026-12-13` |  | **External replications: 0** |
+| `CAIN42_RSI_QUERY1_ACTIVE_DISAMBIG_2026-12-13` | Verdict: `PARTIAL` — Q1 ✅ Q2 ❌ Q3 ✅ Q4 ❌ Q5 ✅ | **External replications: 0 · Model calls: 0** |
+| `CAIN42_RSI_QUERY2_ELIMINATION_2026-12-13` | Verdict: `ELIMINATION_QUERY_SUPPORTED` — E1 ✅ E2 ✅ E3 ✅ E4 ✅ E5 ✅ | **External replications: 0 · Model calls: 0** |
+| `CAIN42_RSI_QUERY3_SCALING_2026-12-13` | Verdict: `ELIMINATION_SCALING_CHARACTERISED` — S1 ✅ S2 ✅ S3 ✅ S4 ✅ S5 ✅ | **External replications: 0 · Model calls: 0** |
+| `CAIN42_RSI_SCHEMA1_PARAMETER_INVENTION_2026-12-14` | Verdict: `SCHEMA_INVENTION_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ❌ H5 ✅ H6 ✅ H7 ✅ H8 ✅ | **External replications: 0 · Model calls: 0 · Arm-evaluations: 17,664 · Primitive applications: 15,361,903** |
+| `CAIN42_RSI_SCHEMA2_VALIDATION_2026-12-14` | Verdict: `VALIDATION_PLACEMENT_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ H8 ✅ H9 ✅ | **External replications: 0 · Model calls: 0 · Charged primitive applications: 26,046,788 (all arms)** |
+| `CAIN42_RSI_TIER1_SCALED_TIER_2026-12-14` | Verdict: `TIER_SCALED_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ | **External replications: 0 · Model calls: 0 · Arm-evaluations: 24,192 · Primitive applications: 9,472,896** |
+| `CAIN42_RSI_TIER2_AUDIT_ORDER_2026-12-14` | Verdict: `AUDIT_ORDER_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ | **External replications: 0 · Model calls: 0 · Arm-evaluations: 9,216 · Primitive applications: 3,043,584** |
+| `CAIN42_RSI_VALID1_FALSIFICATION_GATE_2026-12-14` | Verdict: `VALIDITY_GATE_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H4b ✅ H5 ✅ H6 ✅ H7 ✅ H8 ✅ | **External replications: 0 · Model calls: 0 · Arm-evaluations: 40,448 · Primitive applications: 27,347,594** |
+| `CAIN42_RSI_XFER1_STRING_TRANSFER_2026-12-14` | Verdict: `NOT_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ❌ H6 ✅ H7 ✅ H8 ❌ | **External replications: 0 · Model calls: 0 · Arm-evaluations: 24,384 · Primitive applications: 8,333,532** |
+| `CAIN42_RSI_XFER2_GRAPH_TRANSFER_2026-12-14` | Verdict: `TRANSFER2_SUPPORTED` — H1 ✅ H2 ✅ H3 ✅ H4 ✅ H5 ✅ H6 ✅ H7 ✅ H8 ✅ | **External replications: 0 · Model calls: 0 · Arm-evaluations: 24,384 · Primitive applications: 8,888,360** |
 
-| study | commit | verdict | key result | external replications |
-|---|---|---|---|---|
-| RSI-BOUND-6-LADDER-EDGE | local | `LADDER_EDGE_SUPPORTED` H1–H6 | pooled declared **1.000**, large tails **1.000**, labels 35.17 full / 27.75 edge / 25.25 scaled; 13,492,224 charged ops | 0 |
-| RSI-BOUND-7-HYBRID | local | `HYBRID_LADDER_SUPPORTED` H1–H5, **H6 ❌** | hybrid pooled **1.000**, large tails **1.000** at **33** labels; H6 cost delta +2.0 > +1.5; 13,419,648 ops | 0 |
-| RSI-BOUND-5-DETECT-SYNTH | `97df3a202` | `DETECTION_TO_SOLVE_SUPPORTED` scoped | bands 1.000, tails 0.778, pooled 0.833 before ladder closure | 0 |
-| RSI-BOUND-4-TIERED-COVER | `242a9976b` | `TIERED_COVER_SUPPORTED` | held-out bands 1.000; declared detection 2.58 labels | 0 |
-| RSI-BOUND-3-NO-ERROR-BOUND | `43d9002aa` | `NO_ERROR_CERTIFICATION_BOUND_ESTABLISHED` | exact κ=4; no 1–3 cover | deterministic |
-| RSI-GRAM-2-FEATURE-COMPOSITION | `49044e725` | `FEATURE_COMPOSITION_SUPPORTED` | 5 held-out compositions 1.000; random battery 0.404; in-library 0.940 | 0 |
-| RSI-SCHEMA-2-VALIDATION | `8988a0e4c` | `VALIDATION_PLACEMENT_SUPPORTED` | fixed validation 18.58 % false; aligned 0; random-2 13.66 % | 0 |
-| RSI-EXT-1-FALSIFICATION-CONTROL | `b961d7bfe` | `PILOT_FALSIFICATION_SEEDING_NOT_SUPPORTED` | blind minimality 1.000 vs pilot 0.858 | 0 |
-| RSI-CRITIC-1-ADEQUACY | `60d5318ea` | `ADEQUACY_CRITIC_SUPPORTED` | 34/34 repair; 0/3,584 false | 0 |
-| RSI-AUDIT-2/3 | `b3877b776`, `10512e3ee` | `AUDIT2_SOLVE_SUPPORTED`, `AUDIT3_MULTI_AXIS_SUPPORTED` | length/magnitude bands solved; unions refused | 0 |
-
-**Standing status:** AGI NOT ESTABLISHED · RSI EXPERIMENTAL · LEVEL E NOT ESTABLISHED.
-**External replications:** 0 across the program. Internal replay and cryptographic sealing are not
-external replication.
-
-## 2. Honest limitations carried forward
-
-- All families are constructed; one host; one team.
-- BOUND-6's ladder closure is a declared coverage fix, not a general discovery mechanism.
-- BOUND-7's H6 cost prediction missed (+2.0 labels, not ≤1.5); it is reported, not rescued.
-- The f=0 coincident boundary remains unsolvable by observation.
-- Public visibility, stars, downloads and internal seals do not establish scientific truth.
-
-## 3. Canonical evidence locations (local)
-
-- BOUND-6: `CAIN42_RSI_BOUND6_LADDER_EDGE_2026-12-14/`
-- BOUND-7: `CAIN42_RSI_BOUND7_HYBRID_2026-12-14/`
-- BOUND-5 + addendum: `CAIN42_RSI_BOUND5_DETECT_SYNTH_2026-12-14/`
-- GRAM-2: `CAIN42_RSI_GRAM2_FEATURE_COMPOSITION_2026-12-14/`
-- SCHEMA-2: `CAIN42_RSI_SCHEMA2_VALIDATION_2026-12-14/`
-- EXT-1: `CAIN42_RSI_EXT1_FALSIFICATION_CONTROL_2026-12-14/`
-- CRITIC-1: `CAIN42_RSI_CRITIC1_ADEQUACY_2026-12-13/`
-- AUDIT-2/3: `CAIN42_RSI_AUDIT2_*`, `CAIN42_RSI_AUDIT3_*`
-
-Each package contains its preregistration, results, verifier, VERIFY_LOG, Merkle manifest and
-signature. Every claim above must be traced to those files before publication.
-
-## 4. Publication status
-
-**Not externally deployed.** The authenticated surfaces exist (`gh` account `cainstudio`;
-Hugging Face user `vicentenoriega`), but a complete secret/PII scan, full artifact inventory and
-scientific consistency audit across the ~1,000 local directories were **not** completed in this
-execution. Publishing a partial or unaudited package would violate the mission's own standard.
-See `CAIN42_PUBLICATION_DEPLOYMENT_MANIFEST_2026-12-14.json` for intended repositories,
-surfaces, and blockers.
-
-## 5. Reproduction invitation (once deployed)
-
-Each sealed study can be replayed from its frozen seeds with its `verify_*_offline.py`; no
-credentials or network are required beyond the standard library. Independent results should be
-submitted with environment, commit hash, verifier log and any mismatch. Invitations and
-repository activity are not replications.
+Every claim must be traced to the package named in its row (prereg, results, verifier, Merkle manifest). Publication is not validation.

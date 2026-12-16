@@ -10,6 +10,10 @@ frontier (2026-12-14).
   sequences). Seven against three was only +6.8%, **not supported**. Timing of the single update
   was not tested. It is repeated self-training, not an improver improving itself. Internal study.
   Package: <https://github.com/cainstudio/cain42-seqrec-1-self-training>
+- **Also new (2026-12-16): V12** — letting each version teach the next beat improving once by 1.06
+  tasks per 100, but nothing measurable was gained after generation 3 (**not supported**). The
+  starting engine, given the same compute directly, solved more. Internal study. Package:
+  <https://github.com/cainstudio/cain42-superorganism-v12-compounding-study>
 - **Also new (2026-12-16): ONJOB-1** — learning on the job solved 9 to 14 more tasks per 100 in
   three domains, but the recursive loop gave **no benefit** (-1.3 points). Internal study.
   Package: <https://github.com/cainstudio/cain42-onjob-1-learning-study>

@@ -10,6 +10,9 @@ frontier (2026-12-14).
   sequences). Seven against three was only +6.8%, **not supported**. Timing of the single update
   was not tested. It is repeated self-training, not an improver improving itself. Internal study.
   Package: <https://github.com/cainstudio/cain42-seqrec-1-self-training>
+- **Also new (2026-12-16): MERT-3** — feedback did not help with 80 practice tasks and did with
+  4,000 (all 5 planned tests supported), but spending the same work directly on the test beat it
+  by 12 to 41 points. Artificial worlds, internal study. Package: <https://github.com/cainstudio/cain42-mert-3-feedback-study>
 - **Also new (2026-12-16): V12** — letting each version teach the next beat improving once by 1.06
   tasks per 100, but nothing measurable was gained after generation 3 (**not supported**). The
   starting engine, given the same compute directly, solved more. Internal study. Package:

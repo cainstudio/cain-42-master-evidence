@@ -45,7 +45,7 @@ self-improvement (RSI) of bounded program-discovery systems.
 ## What it is not
 
 - Not an AGI, general learner, or natural-task benchmark system.
-- **0 external replications.** Internal verification and sealing are not external replication.
+- **External verification of CAIN-42: [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (signed paid offline review, 165 checks across 100 repositories) · [Darla Brown](https://zenodo.org/records/25246277) (signed reproduction of the frozen KSR-81R engine; run output not public yet).** Studies in this index are internal. Internal verification and sealing are not external replication.
 - Not unbounded invention: grammar, schema library, ladder and ontology are declared; residuals
   are measured.
 - Not a solution to the f=0 coincident boundary.

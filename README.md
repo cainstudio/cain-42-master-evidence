@@ -5,6 +5,16 @@ frontier (2026-12-14).
 
 **Status: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
+- **Newest (2026-12-16): SEQREC-1** — seven self-training updates scored 43% higher than one at
+  equal steps, and 28% higher than one given 1.4 times the steps (10 of 10 seeds, sealed OEIS
+  sequences). Seven against three was only +6.8%, **not supported**. Timing of the single update
+  was not tested. It is repeated self-training, not an improver improving itself. Internal study.
+  Package: <https://github.com/cainstudio/cain42-seqrec-1-self-training>
+- **Also new (2026-12-16): ONJOB-1** — learning on the job solved 9 to 14 more tasks per 100 in
+  three domains, but the recursive loop gave **no benefit** (-1.3 points). Internal study.
+  Package: <https://github.com/cainstudio/cain42-onjob-1-learning-study>
+- Newer studies are listed on the [project profile](https://github.com/cainstudio). Entries below
+  date from 14 December 2026 or earlier, including any marked "Newest".
 - Latest frontier: RSI-BOUND-6 (`LADDER_EDGE_SUPPORTED`, pooled declared 1.000, large tails
   1.000) and RSI-BOUND-7 (`HYBRID_LADDER_SUPPORTED`, H6 cost miss reported).
 - **New (2026-12-14): RSI-RESID-3** — the static-best-arm ceiling held (H1 FAIL: solve tied 0.8529,

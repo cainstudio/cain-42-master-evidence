@@ -35,8 +35,8 @@ frontier (2026-12-14).
   <https://github.com/cainstudio/CAIN-42-Superorganism/discussions/9>
 - External offline review: **1 signed**. Amanda's [signed paid review](https://github.com/cainstudio/cain-42-external-review-ledger) of 8 December 2026 reports 165 offline checks passed across 100 public repositories.
 - External reproductions: **1 signed and published**, by [Darla Brown](https://zenodo.org/records/25246277) on 15 December 2026, of the frozen
-  KSR-81R engine ([record](https://github.com/cainstudio/cain-43-independent-reproduction/tree/main/external_reproductions/2026-12-15-darla-brown)); the run output is not public yet. Independent scientific
-  replications: **0**. None of the studies in this index has been repeated externally. Internal replay and cryptographic sealing are not external
+  KSR-81R engine ([record](https://github.com/cainstudio/cain-43-independent-reproduction/tree/main/external_reproductions/2026-12-15-darla-brown)); the run output is not public yet. The studies in this index are
+  internal unless a row says otherwise. Internal replay and cryptographic sealing are not external
   replication.
 - The index lists each study's result, limitations, and canonical local evidence package.
 - Reproduction: each sealed study ships a `verify_*_offline.py`; run it from the package with

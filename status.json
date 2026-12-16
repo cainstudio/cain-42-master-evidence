@@ -3,7 +3,6 @@
  "generated_at": "2026-12-14T01:43:59.355684Z",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "definition": "Governed experimental recursive-self-improvement architecture for bounded program discovery; not an AGI.",
- "external_replications": 0,
  "latest": {
   "RSI-BOUND-6": {
    "verdict": "LADDER_EDGE_SUPPORTED",
@@ -278,5 +277,11 @@
    "verdict": "Verdict: `TRANSFER2_SUPPORTED` \u2014 H1 \u2705 H2 \u2705 H3 \u2705 H4 \u2705 H5 \u2705 H6 \u2705 H7 \u2705 H8 \u2705",
    "external": "**External replications: 0 \u00b7 Model calls: 0 \u00b7 Arm-evaluations: 24,384 \u00b7 Primitive applications: 8,888,360**"
   }
- ]
+ ],
+ "external_verification": {
+  "offline_reviews_signed": 1,
+  "reviewer": "Amanda (paid, 165 checks, 100 repositories)",
+  "reproductions_signed": 1,
+  "reproducer": "Darla Brown (frozen KSR-81R, Zenodo 25246277)"
+ }
 }
